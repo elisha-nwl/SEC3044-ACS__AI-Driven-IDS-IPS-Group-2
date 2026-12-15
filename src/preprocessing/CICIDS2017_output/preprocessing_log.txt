@@ -1,0 +1,81 @@
+[1] Found 8 CSV files
+    Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv: 225,745 rows
+    Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv: 286,467 rows
+    Friday-WorkingHours-Morning.pcap_ISCX.csv: 191,033 rows
+    Monday-WorkingHours.pcap_ISCX.csv: 529,918 rows
+    Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv: 288,602 rows
+    Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv: 170,366 rows
+    Tuesday-WorkingHours.pcap_ISCX.csv: 445,909 rows
+    Wednesday-workingHours.pcap_ISCX.csv: 692,703 rows
+[1] Merged: 2,830,743 rows, 79 columns
+[2] inf values found: 4,376
+[2] NaN values found: 5,734
+[2] Rows after dropping NaN/inf: 2,827,876 (removed 2,867)
+[2] Rows after removing duplicates: 2,520,798 (removed 307,078)
+[2] Label distribution after cleaning:
+Label
+BENIGN                        2095057
+DoS Hulk                       172846
+DDoS                           128014
+PortScan                        90694
+DoS GoldenEye                   10286
+FTP-Patator                      5931
+DoS slowloris                    5385
+DoS Slowhttptest                 5228
+SSH-Patator                      3219
+Bot                              1948
+Web Attack - Brute Force         1470
+Web Attack - XSS                  652
+Infiltration                       36
+Web Attack - Sql Injection         21
+Heartbleed                         11
+[3] Train: 1,764,558 rows | Test: 756,240 rows
+[4] Constant features removed (8): ['Bwd PSH Flags', 'Bwd URG Flags', 'Fwd Avg Bytes/Bulk', 'Fwd Avg Packets/Bulk', 'Fwd Avg Bulk Rate', 'Bwd Avg Bytes/Bulk', 'Bwd Avg Packets/Bulk', 'Bwd Avg Bulk Rate']
+[4] Highly correlated features removed (25); 45 left
+[4] Top 30 features by Random Forest importance:
+Destination Port               0.1001
+Init_Win_bytes_backward        0.0553
+Fwd Packet Length Max          0.0484
+Bwd Packets/s                  0.0399
+Total Length of Fwd Packets    0.0388
+Max Packet Length              0.0387
+Init_Win_bytes_forward         0.0351
+Flow IAT Std                   0.0345
+Fwd IAT Std                    0.0343
+Bwd Header Length              0.0341
+Flow Duration                  0.0337
+Flow IAT Mean                  0.0335
+Flow IAT Max                   0.0308
+Flow Packets/s                 0.0301
+Fwd IAT Mean                   0.0300
+Packet Length Mean             0.0296
+Bwd Packet Length Max          0.0288
+Fwd Packet Length Mean         0.0280
+Packet Length Variance         0.0271
+Fwd Header Length              0.0251
+Fwd IAT Min                    0.0229
+Bwd Packet Length Min          0.0223
+Flow Bytes/s                   0.0190
+Total Fwd Packets              0.0186
+Flow IAT Min                   0.0169
+Active Min                     0.0149
+Bwd IAT Total                  0.0147
+PSH Flag Count                 0.0145
+Min Packet Length              0.0141
+Bwd IAT Mean                   0.0120
+[6] Class weights (balanced):
+    BENIGN: 0.080
+    Bot: 86.244
+    DDoS: 1.313
+    DoS GoldenEye: 16.338
+    DoS Hulk: 0.972
+    DoS Slowhttptest: 32.141
+    DoS slowloris: 31.212
+    FTP-Patator: 28.333
+    Heartbleed: 14704.650
+    Infiltration: 4705.488
+    PortScan: 1.853
+    SSH-Patator: 52.214
+    Web Attack - Brute Force: 114.322
+    Web Attack - Sql Injection: 7842.480
+    Web Attack - XSS: 257.976

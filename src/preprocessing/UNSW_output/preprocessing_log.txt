@@ -1,0 +1,78 @@
+[1] Loaded train: 175,341 rows | test: 82,332 rows | 36 columns
+[2] NaN values in train: 0 | test: 0
+[2] Duplicates removed -> train: 78,519 (left 96,822) | test: 32,361 (left 49,971)
+[2] Test rows identical to a train row (removed): 1,571
+[2] Final test size: 48,400
+[2] Label distribution (train):
+Label
+BENIGN            48894
+Exploits          19360
+Fuzzers           14082
+Reconnaissance     6000
+DoS                3369
+Generic            1800
+Backdoor           1121
+Analysis           1119
+Shellcode           954
+Worms               123
+[2] Label distribution (test):
+Label
+BENIGN            31071
+Exploits           7389
+Fuzzers            4231
+Reconnaissance     2012
+DoS                1504
+Generic            1257
+Analysis            323
+Shellcode           303
+Backdoor            268
+Worms                42
+[3] proto: kept ['tcp', 'udp'] + other
+[3] service: kept ['-', 'http', 'dns', 'smtp', 'ftp-data', 'ftp', 'ssh', 'pop3'] + other
+[3] state: kept ['FIN', 'CON', 'INT'] + other
+[3] Features after encoding: 45
+[4] Constant features removed (0): []
+[4] Highly correlated features removed (8): ['sbytes', 'dbytes', 'sloss', 'dloss', 'dwin', 'ct_ftp_cmd', 'proto_tcp', 'state_FIN']
+[4] 37 features left
+[4] Top 30 features by Random Forest importance:
+smean                0.1505
+dmean                0.0713
+sload                0.0706
+dload                0.0609
+sjit                 0.0421
+tcprtt               0.0415
+synack               0.0415
+dur                  0.0411
+dpkts                0.0383
+rate                 0.0374
+ackdat               0.0369
+ct_src_dport_ltm     0.0364
+sinpkt               0.0358
+dinpkt               0.0355
+service_-            0.0344
+djit                 0.0314
+spkts                0.0311
+proto_other          0.0308
+response_body_len    0.0248
+service_dns          0.0234
+service_http         0.0177
+ct_dst_sport_ltm     0.0139
+proto_udp            0.0136
+ct_flw_http_mthd     0.0107
+trans_depth          0.0091
+state_INT            0.0066
+swin                 0.0039
+service_smtp         0.0022
+state_CON            0.0015
+service_other        0.0015
+[6] Class weights (balanced):
+    Analysis: 8.653
+    BENIGN: 0.198
+    Backdoor: 8.637
+    DoS: 2.874
+    Exploits: 0.500
+    Fuzzers: 0.688
+    Generic: 5.379
+    Reconnaissance: 1.614
+    Shellcode: 10.149
+    Worms: 78.717

@@ -1,0 +1,17 @@
+{
+  "BENIGN": 0.08021416409655659,
+  "Bot": 86.24428152492669,
+  "DDoS": 1.3127686642115834,
+  "DoS GoldenEye": 16.3385,
+  "DoS Hulk": 0.9722725469452526,
+  "DoS Slowhttptest": 32.141311475409836,
+  "DoS slowloris": 31.211780313080393,
+  "FTP-Patator": 28.33265895953757,
+  "Heartbleed": 14704.65,
+  "Infiltration": 4705.488,
+  "PortScan": 1.8529628579529345,
+  "SSH-Patator": 52.21358189081225,
+  "Web Attack - Brute Force": 114.32186588921283,
+  "Web Attack - Sql Injection": 7842.48,
+  "Web Attack - XSS": 257.9763157894737
+}
